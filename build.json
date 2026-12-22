@@ -991,7 +991,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-work-tools",
- "build_id": "db340d10bb70ed01",
+ "build_id": "3288aa3aa6196b03",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1001,7 +1001,7 @@
   "a/claude-plan-diff/index.html": "90b8eec972d416fdabaf815223f89cf40a2de544aa1e2e893d86ad265cb86fb3",
   "a/copilot-business-personal-diff/index.html": "f7ef08da0c0a184ddff1347d2435062d0c16502baf23954043f7555970c89cd4",
   "a/gemini-paid-free-workspace-diff/index.html": "ba7b0cbe3b55048e1096ca3e392ff15df52843ec93ac784596f7e7e2e94fc4f2",
-  "a/genai-company-rules/index.html": "e685460c4faa2ea63810360b1ed4aca5bcb9e9ebc9f1dbf91fec4ef38c0deebc",
+  "a/genai-company-rules/index.html": "7a525ee1f63f293aea198709621eec99c8cda57934f64bd6e90db878ee3071ac",
   "a/training-optout-compare/index.html": "3eb93016e09a2b5fe6d1766e79c6282542e38d2f4796c8d81ccb401a7105c007",
   "about/index.html": "abca37606a028360a9718e150cc99a20a10e030b370287c24b317edd714df8f5",
   "ad-policy/index.html": "8e8981e2a0b5fa91b0c5f791fb36c9616d3c7aa7c6058e42240f0880216884e2",
@@ -1010,6 +1010,7 @@
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "changelog/index.html": "c0a532d3ab00662aa358f85261cb0e0d8df1cb060fc79def0327f987394d5a1d",
   "index.html": "03fd1b9344c4eb789ebac42754c968d1df7cb50f76799f8d9a6925dcde5f0335",
+  "p/restart/index.html": "89e3ae1caa79cb5c3791d9023998ae615c0153947596485b610b81e9139dd4af",
   "privacy/index.html": "291d6df68accba17c08284969a0d1945c44ee9f30160e2482d68364d4921ceaf",
   "robots.txt": "4684b0e486e4cc4aa93e7b83b702c4e9a8fc7c7eb66f8a2bc8d5baec8196535f",
   "sitemap.xml": "cb84d09fb8b5c19be91a2741f8993dba30772d6b091dee7e6d594455188e1b60"
