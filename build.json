@@ -1139,7 +1139,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-work-tools",
- "build_id": "ba549d9a7de6a97f",
+ "build_id": "00d889b9655bb754",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1159,7 +1159,8 @@
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "changelog/index.html": "cfa3962db4d9a37e592f900dd41f5a9a72afb74529725e591d235fa69bafa472",
   "index.html": "af14127a382ee8d6d91466e297b01424243e9c4dbc025b03e871ce22bdda7169",
-  "p/restart/index.html": "89e3ae1caa79cb5c3791d9023998ae615c0153947596485b610b81e9139dd4af",
+  "p/dupcheck/index.html": "9e14011b4bcafae58725d84bdf7c1484ed2bb96c1b298b6e266d97bf0c4e0a07",
+  "p/restart/index.html": "4bdfff8c7d53b43013365b7536405e5405657eaac34e7cf5c843181f5c02d1ca",
   "privacy/index.html": "291d6df68accba17c08284969a0d1945c44ee9f30160e2482d68364d4921ceaf",
   "robots.txt": "4684b0e486e4cc4aa93e7b83b702c4e9a8fc7c7eb66f8a2bc8d5baec8196535f",
   "sitemap.xml": "6e49c955b8704fb6779390e814dd4564f6ca8621ea31e469338bf56c0750f890"
