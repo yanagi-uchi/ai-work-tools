@@ -1287,7 +1287,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-work-tools",
- "build_id": "1b0d65e3f4b46f45",
+ "build_id": "3b2fe86c4159e775",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1298,7 +1298,7 @@
   "a/claude-plan-choose-by-limit/index.html": "cc0552b2d35e543ba96c2485a52f8d35e46c2b0979786b479b35e748e90d28c2",
   "a/claude-plan-diff/index.html": "bd0e8bee3bca4bf9ee0388125aef8a055216cb03e7ec6eed4d605d9087e31bef",
   "a/copilot-business-personal-diff/index.html": "299746869cb9bf14625debc73a5d9e30362a53e50e6d00bfd65736670d20ccfc",
-  "a/enterprise-vs-commercial-data-protection/index.html": "fc023af059b5a40475552395f96974c86755e6f40ceb51d7d9d4df38423d6394",
+  "a/enterprise-vs-commercial-data-protection/index.html": "d8aefc737e614a23ee13a1934b167919224fd74c35a14b2163eeee93e73cde82",
   "a/gemini-paid-free-workspace-diff/index.html": "ba7b0cbe3b55048e1096ca3e392ff15df52843ec93ac784596f7e7e2e94fc4f2",
   "a/genai-company-rules/index.html": "7a525ee1f63f293aea198709621eec99c8cda57934f64bd6e90db878ee3071ac",
   "a/training-optout-compare/index.html": "bf0ca2a61676a0a9fbe8ce69847aa7f032377b4bb7d6b5af81261fa7f9ca295b",
@@ -1307,13 +1307,13 @@
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cfae7189e4659faecf3f59ff7ed9db174b809cd049b807ec2a3fbc3938ce5173",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
-  "changelog/index.html": "1bcb6a058ecec592a6ab9accd9eea7104a792f2cd4570a44fc75d3a8b2252c4a",
-  "index.html": "a06d01e0ed104ab1015a5e2041eb9fd72eed75bdd82fb721ee805abf635ba5e0",
+  "changelog/index.html": "ce20275b6cfeb1e677df293999f74159624e01efe2db422cf67bcd17a4eb648e",
+  "index.html": "1f8908f0b43a2fa4e0944658d91929d1a4b3fb77a873cbfae559019ab9bcb763",
   "p/dupcheck/index.html": "9e14011b4bcafae58725d84bdf7c1484ed2bb96c1b298b6e266d97bf0c4e0a07",
   "p/restart/index.html": "4bdfff8c7d53b43013365b7536405e5405657eaac34e7cf5c843181f5c02d1ca",
   "privacy/index.html": "291d6df68accba17c08284969a0d1945c44ee9f30160e2482d68364d4921ceaf",
   "robots.txt": "4684b0e486e4cc4aa93e7b83b702c4e9a8fc7c7eb66f8a2bc8d5baec8196535f",
-  "sitemap.xml": "f987059881c6520b6c6e587cecab94dffcf201bc1b25364294a3dc4d09d36ed1"
+  "sitemap.xml": "7cf88f0f43db564cc414c0012e6bcaca8556412a21453fe7bc49b8d7f850037b"
  },
  "prices": null,
  "schema": "affiliate-desk-build/1",
